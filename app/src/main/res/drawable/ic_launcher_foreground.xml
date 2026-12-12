@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cat face for the app icon (108 x 108, face kept inside the central safe zone) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- ears -->
+    <path android:fillColor="#F4A259" android:strokeColor="#5A3A22" android:strokeWidth="2"
+        android:pathData="M33,56 L36,30 L50,41 Z" />
+    <path android:fillColor="#F4A259" android:strokeColor="#5A3A22" android:strokeWidth="2"
+        android:pathData="M75,56 L72,30 L58,41 Z" />
+    <path android:fillColor="#F7B2BF" android:pathData="M37,50 L38.5,35.5 L46,42 Z" />
+    <path android:fillColor="#F7B2BF" android:pathData="M71,50 L69.5,35.5 L62,42 Z" />
+    <!-- head -->
+    <path android:fillColor="#F4A259" android:strokeColor="#5A3A22" android:strokeWidth="2"
+        android:pathData="M31,60 A23,20 0 1,0 77,60 A23,20 0 1,0 31,60 Z" />
+    <!-- muzzle -->
+    <path android:fillColor="#FFE6C4"
+        android:pathData="M44,70 A10,6.5 0 1,0 64,70 A10,6.5 0 1,0 44,70 Z" />
+    <!-- eyes -->
+    <path android:fillColor="#4E9A3E" android:pathData="M41,59 A4.5,4.5 0 1,0 50,59 A4.5,4.5 0 1,0 41,59 Z" />
+    <path android:fillColor="#4E9A3E" android:pathData="M58,59 A4.5,4.5 0 1,0 67,59 A4.5,4.5 0 1,0 58,59 Z" />
+    <path android:fillColor="#1A1A1A" android:pathData="M44,59 A1.6,3.6 0 1,0 47.2,59 A1.6,3.6 0 1,0 44,59 Z" />
+    <path android:fillColor="#1A1A1A" android:pathData="M61,59 A1.6,3.6 0 1,0 64.2,59 A1.6,3.6 0 1,0 61,59 Z" />
+    <!-- nose -->
+    <path android:fillColor="#F28CA0" android:pathData="M51.5,66 L56.5,66 L54,69 Z" />
+    <!-- forehead stripes -->
+    <path android:strokeColor="#D9792B" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:pathData="M54,42 L54,48 M48,43 L49,48 M60,43 L59,48" />
+</vector>
